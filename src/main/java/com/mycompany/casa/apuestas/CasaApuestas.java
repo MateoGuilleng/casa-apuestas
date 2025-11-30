@@ -1,22 +1,9 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- */
-
 package com.mycompany.casa.apuestas;
 
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Scanner;
 
-/**
- * Clase: CasaDeApuestas
- * - Atributos:
- *   - String nombre
- *   - List<Jugador> jugadores
- *   - List<EventoDeportivo> eventos
- *   - List<TicketApuesta> tickets
- * - Relación: Agregación con Jugador y EventoDeportivo.
- */
 public class CasaApuestas {
 
     private String nombre;

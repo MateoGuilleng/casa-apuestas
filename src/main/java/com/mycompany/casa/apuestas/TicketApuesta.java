@@ -50,7 +50,7 @@ public class TicketApuesta {
     public String toString() {
         StringBuilder sb = new StringBuilder();
         sb.append("TicketApuesta{")
-          .append("codigo='").append(codigo).append(''')
+          .append("codigo='").append(codigo).append('\'')
           .append(", jugador=").append(jugador.getNombre())
           .append(", montoTotal=").append(montoTotal)
           .append(", lineas=[");
